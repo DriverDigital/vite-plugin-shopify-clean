@@ -16,5 +16,5 @@ concurrency:
 
 jobs:
   validate:
-    uses: DriverDigital/workflows/.github/workflows/dependabot-validate.yml@1d5214a11adb0788353d3623782516fc14fad318 # v1.23.0
+    uses: DriverDigital/workflows/.github/workflows/dependabot-validate.yml@74c64058f79f3e40d087fc5f70705c37acd1c7d6 # v1.24.0
     # No secrets: line; this job runs untrusted code.
